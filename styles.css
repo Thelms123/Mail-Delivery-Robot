@@ -1,0 +1,60 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f9f9f9;
+    /*background: #eef2f3;
+    margin: 0;
+    padding: 20px;*/
+}
+canvas{
+    background-color: #fff;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+}
+button{
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+/*
+h1{
+    color: #333;
+}
+#village{
+    position: relative;
+    width: 600px;
+    height: 600px;
+    margin: 20px auto;
+    background: #d0f0c0;
+    border: 3px solid #333;
+    border-radius: 10px;
+}
+.place{
+    position: absolute;
+    width: 80px;
+    height: 30px;
+    background: #fff;
+    border: 2px solid #555;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+.robot{
+    width: 20px;
+    height: 20px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    transition: all 0.5s ease;
+}
+.parcel{
+    width: 10px;
+    height: 10px;
+    background: blue;
+    border-radius: 50%;
+    position: absolute;
+}
+*/
